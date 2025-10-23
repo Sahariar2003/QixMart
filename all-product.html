@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Your Website</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+     <!-- Preloader -->
+     <div class="plorixa-loader">
+        <div class="loader-ring">
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+        </div>
+        <div class="loader-text">QIXMART</div>
+    </div>
+    <!-- /End Preloader -->
+    <!-- Header Section -->
+    <section class="header-section">
+        <!-- Top Header -->
+        <div class="top-header bg-white py-3">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Social Icons & Call -->
+                    <div class="col-md-4">
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Free Shipping Text -->
+                    <div class="col-12 col-md-4 text-center">
+                        <span class="top-header-text">
+                            Quality, Innovation, and Excellence
+                        </span>
+                    </div>
+
+                    <!-- Currency & Language Dropdowns -->
+                    <div class="col-md-4 text-end">
+                        <div class="dropdown d-inline-block me-3">
+                            <button class="btn btn-link text-dark text-decoration-none dropdown-toggle py-0 small"
+                                type="button" data-bs-toggle="dropdown">
+                                USD
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="#">USD</a></li>
+                                <li><a class="dropdown-item" href="#">EUR</a></li>
+                                <li><a class="dropdown-item" href="#">GBP</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="dropdown d-inline-block me-3">
+                            <button class="btn btn-link text-dark text-decoration-none dropdown-toggle py-0 small"
+                                type="button" data-bs-toggle="dropdown">
+                                English
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="#">English</a></li>
+                                <li><a class="dropdown-item" href="#">Spanish</a></li>
+                                <li><a class="dropdown-item" href="#">French</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header py-3">
+            <div class="container">
+                <div class="row">
+                    <!-- Brand Name -->
+                    <div class="col-12 col-md-3">
+                        <a href="/" class="text-decoration-none">
+                            <h1 class="brand-name m-0"><span>Q</span>ix<span>M</span>art<span>.</span></h1>
+                        </a>
+                    </div>
+
+                    <!-- Search Box -->
+                    <div class="col-6 col-md-6">
+                        <div class="search-box">
+                            <form class="d-flex position-relative">
+                                <select class="form-select category-select" style="width: 130px; border-radius: 5px 0 0 5px;">
+                                    <option value="">All Categories</option>
+                                    <option value="electronics">Electronics</option>
+                                    <option value="clothing">Clothing</option>
+                                    <option value="home">Home & Kitchen</option>
+                                    <option value="sports">Sports</option>
+                                    <option value="hardware">Hardware</option>
+                                    <option value="technology">Technology</option>
+                                </select>
+                                <input type="search" class="form-control search-input" placeholder="Enter your product name here" style="border-radius: 0;">
+                                <button type="submit" class="btn search-btn" style="border-radius: 0 5px 5px 0;">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Icons -->
+                    <div class="col-6 col-md-3 icons-wrapper mt-3">
+                        <div class="header-icons d-flex justify-content-end">
+                            <div class="auth-dropdown-wrapper">
+                                <a href="#" class="icon-link" id="profileIcon">
+                                    <i class="far fa-user"></i>
+                                </a>
+                                <div class="auth-dropdown" id="authDropdown">
+                                   
+                                   <!-- Sign In Form -->
+                                   <div class="auth-form signin-form" id="signinForm" >
+                                    <h5>Welcome Back</h5>
+                                    <form>
+                                        <div class="mb-2">
+                                            <input type="email" class="form-control" placeholder="Email" required>
+                                        </div>
+                                        <div class="mb-2">
+                                            <input type="password" class="form-control" placeholder="Password" required>
+                                        </div>
+                                        <button type="submit" class="w-100">Sign In</button>
+                                    </form>
+                                    <p class="text-center mt-2">
+                                        Don't have an account? 
+                                        <a href="#" id="showSignup">Sign Up</a>
+                                    </p>
+                                </div>
+                                   
+                                    <!-- Sign Up Form -->
+                                    <div class="auth-form signup-form" id="signupForm" style="display: none;">
+                                        <h5>Create Account</h5>
+                                        <form>
+                                            <div class="mb-2">
+                                                <input type="text" class="form-control" placeholder="Full Name" required>
+                                            </div>
+                                            <div class="mb-2">
+                                                <input type="email" class="form-control" placeholder="Email" required>
+                                            </div>
+                                            <div class="mb-2">
+                                                <input type="password" class="form-control" placeholder="New Password" required>
+                                            </div>
+                                            <div class="mb-2">
+                                                <input type="password" class="form-control" placeholder="Confirm Password" required>
+                                            </div>
+                                            <button type="submit" class="w-100">Sign Up</button>
+                                        </form>
+                                        <p class="text-center mt-2">
+                                            Already have an account? 
+                                            <a href="#" id="showSignin">Sign In</a>
+                                        </p>
+                                    </div>
+                                    
+                                    
+                                </div>
+                            </div>
+                            <a href="#" class="icon-link">
+                                <i class="far fa-heart"></i>
+                                <span class="badge">0</span>
+                            </a>
+                            <a href="#" class="icon-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="badge">0</span>
+                            </a>
+                            <div class="cart-dropdown">
+                                <div class="cart-items">
+                                    <div class="cart-item">
+                                        <img src="image/product-01.png" alt="Product">
+                                        <div class="item-details">
+                                            <h6>Myinnov M6s TWS</h6>
+                                            <p class="price">$99.99</p>
+                                            <div class="quantity">
+                                                <button class="qty-btn minus">-</button>
+                                                <input type="number" value="1" min="1">
+                                                <button class="qty-btn plus">+</button>
+                                            </div>
+                                        </div>
+                                        <button class="remove-item"><i class="fas fa-times"></i></button>
+                                    </div>
+                                    <div class="cart-item">
+                                        <img src="image/product-02.jpg" alt="Product">
+                                        <div class="item-details">
+                                            <h6>Fantech HQ54</h6>
+                                            <p class="price">$99.99</p>
+                                            <div class="quantity">
+                                                <button class="qty-btn minus">-</button>
+                                                <input type="number" value="1" min="1">
+                                                <button class="qty-btn plus">+</button>
+                                            </div>
+                                        </div>
+                                        <button class="remove-item"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <div class="cart-summary">
+                                    <div class="subtotal">
+                                        <span>Subtotal:</span>
+                                        <span>$199.98</span>
+                                    </div>
+                                    <div class="cart-buttons">
+                                        <a href="#" class="btn btn-outline-primary">View Cart</a>
+                                        <a href="#" class="btn btn-primary">Checkout</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- End Header Section -->
+    <!-- second header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-itom dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold fs-6 me-2" href="#" id="topCategoriesDropdown"
+                            role="button" data-bs-toggle="dropdown">
+                            <i class="fa-solid fa-bars"></i> All Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="topCategoriesDropdown">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Clothing</a></li>
+                            <li><a class="dropdown-item" href="#">Home & Kitchen</a></li>
+                            <li><a class="dropdown-item" href="#">Sports</a></li>
+                            <li><a class="dropdown-item" href="#">Hardware</a></li>
+                            <li><a class="dropdown-item" href="#">Technology</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="about.html">About Us</a></li>
+                   
+                </ul>
+            </div>
+
+            <div class="text-center p-4">
+                <p id="currentDate" class="fs-5 text-muted"></p>
+            </div>
+        </div>
+
+
+    </nav>
+
+
+ 
+<!-- Featured Products Section -->
+<div class="container my-5">
+    <h2 class="text-center mb-2">Top Trending Products</h2>
+    <p class="text-center text-muted mb-4">Check & Get Your Desired Product!</p>
+    
+    <div class="row g-4">
+        <!-- Product 1 -->
+        
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/drones/toy-drone/a9002/a9002-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">A9002 4K HD Camera Toy Drone</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/calculator/casio/hl-815l/hl-815l-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Casio HL-815L Portable Basic Calculator</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earbuds/hoco/ew25/ew25-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Hoco EW25 TWS Wireless Bluetooth Earbuds</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earbuds/xiaomi/black-shark-lucifer-t7/black-shark-lucifer-t7-01-200x200.jpg" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Black Shark Lucifer T7 TWS Earbuds</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earbuds/awei/t13-pro/t13-pro-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Awei T13 Pro TWS Waterproof Touch Sports Earbuds</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earphone/oraimo/conch-2/conch-2-black-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Oraimo Conch 2 OEP-E11 In-ear Earphones</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/drones/dji/mini-3-pro/mini-3-pro-09-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">DJI Mini 3 Pro Drone with RC Controller (Standard Version)</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/smart-watch/colmi/p71/p71-04-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">COLMI P71 Bluetooth Calling Smart Watch</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/smartwatch/boat/wave-call/wave-call-02-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">boAt Wave Call Bluetooth Calling Smart Watch</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/projector/optoma/x400lve/x400lve-200x200.jpg" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Optoma X400LVe XGA 4000 Lumens Professional Projectors</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/camera/action-camera/dji/osmo-pocket-3-creator-combo/osmo-pocket-3-creator-combo-01-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">DJI Osmo Pocket 3 Creator Combo 3 Axis Gimbal Stabilizer Action Camera</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/desktop-pc/all-in-one/lenovo/f0gh003dlk/f0gh003dlk-01-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Lenovo IdeaCentre AIO 3 24IAP7 Core i5 13th Gen 23.8" All-in-One Desktop PC</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/interactive-display/dahua/lph75-mc470-p/lph75-mc470-p-01-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Dahua LPH65-MC470-P 65'' 4K Smart Interactive Flat Panel Display with 48MP Camera</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/amd-ryzen-5-8500g-desktop-pc-00-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">AMD Ryzen 5 3400G Processor Desktop PC</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/q27g3z/q27g3z-01-200x200.webp">
+                    <div class="card-body">
+                        <h5 class="card-title">AOC AGON Q27G3ZN 27" 260Hz 2K QHD Fast IPS Gaming Monitor</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/laptop/acer/ph16-71-i7/ph16-71-i7-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Acer Predator Helios 16 PH16-72-93G9 Core i9 14th Gen RTX 4080 12GB GDDR6 Graphics 16"</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/drones/toy-drone/a9002/a9002-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">A9002 4K HD Camera Toy Drone</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/calculator/casio/hl-815l/hl-815l-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Casio HL-815L Portable Basic Calculator</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earbuds/hoco/ew25/ew25-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Hoco EW25 TWS Wireless Bluetooth Earbuds</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earbuds/xiaomi/black-shark-lucifer-t7/black-shark-lucifer-t7-01-200x200.jpg" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Black Shark Lucifer T7 TWS Earbuds</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earbuds/awei/t13-pro/t13-pro-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Awei T13 Pro TWS Waterproof Touch Sports Earbuds</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/earphone/oraimo/conch-2/conch-2-black-01-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Oraimo Conch 2 OEP-E11 In-ear Earphones</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/drones/dji/mini-3-pro/mini-3-pro-09-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">DJI Mini 3 Pro Drone with RC Controller (Standard Version)</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/smart-watch/colmi/p71/p71-04-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">COLMI P71 Bluetooth Calling Smart Watch</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/smartwatch/boat/wave-call/wave-call-02-228x228.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">boAt Wave Call Bluetooth Calling Smart Watch</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/projector/optoma/x400lve/x400lve-200x200.jpg" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Optoma X400LVe XGA 4000 Lumens Professional Projectors</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/camera/action-camera/dji/osmo-pocket-3-creator-combo/osmo-pocket-3-creator-combo-01-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">DJI Osmo Pocket 3 Creator Combo 3 Axis Gimbal Stabilizer Action Camera</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/desktop-pc/all-in-one/lenovo/f0gh003dlk/f0gh003dlk-01-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Lenovo IdeaCentre AIO 3 24IAP7 Core i5 13th Gen 23.8" All-in-One Desktop PC</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/interactive-display/dahua/lph75-mc470-p/lph75-mc470-p-01-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Dahua LPH65-MC470-P 65'' 4K Smart Interactive Flat Panel Display with 48MP Camera</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/desktop-pc/desktop-offer/amd-ryzen-5-8500g-desktop-pc-00-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">AMD Ryzen 5 3400G Processor Desktop PC</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/monitor/aoc/q27g3z/q27g3z-01-200x200.webp">
+                    <div class="card-body">
+                        <h5 class="card-title">AOC AGON Q27G3ZN 27" 260Hz 2K QHD Fast IPS Gaming Monitor</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-3">
+            <a href="product-details.html" class="text-decoration-none">
+                <div class="card product-card h-100">
+                    <div class="discount-badge">Save: $50 (-10%)</div>
+                    <img src="https://www.startech.com.bd/image/cache/catalog/laptop/acer/ph16-71-i7/ph16-71-i7-200x200.webp" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                    <div class="card-body">
+                        <h5 class="card-title">Acer Predator Helios 16 PH16-72-93G9 Core i9 14th Gen RTX 4080 12GB GDDR6 Graphics 16"</h5>
+                        <div class="price-block">
+                            <span class="current-price">$49.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+        
+    
+    </div>
+</div>
+
+   <!-- Start Footer Area -->
+   <footer class="footer">
+    <!-- Start Footer Top -->
+    <div class="footer-top">
+        <div class="container">
+            <div class="inner-content">
+                <div class="row">
+                    <div class="col-lg-3 col-md-4 col-12">
+                        <div class="footer-logo">
+                            <h1 class="brand-name m-0"><span>Q</span><span style="color: white;">ix</span><span>M</span><span style="color: white;">art</span><span>.</span></h1>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-8 col-12">
+                        <div class="footer-newsletter">
+                            <h4 class="title">
+                                Subscribe to our Newsletter
+                                <span>Get all the latest information, Sales and Offers.</span>
+                            </h4>
+                            <div class="newsletter-form-head">
+                                <form action="#" method="get" target="_blank" class="newsletter-form">
+                                    <input name="EMAIL" placeholder="Email address here..." type="email">
+                                    <div class="button">
+                                        <button class="btn">Subscribe<span class="dir-part"></span></button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer Top -->
+    <!-- Start Footer Middle -->
+    <div class="footer-middle">
+        <div class="container">
+            <div class="bottom-inner">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <!-- Single Widget -->
+                        <div class="single-footer f-contact">
+                            <h3>Get In Touch With Us</h3>
+                            <p class="phone">Phone: +1 (900) 33 169 7720</p>
+                            <p class="mail">
+                                <a href="#">support@plorixa.com</a>
+                            </p>
+                            <p class="address">Address: 123 Anywhere, Any City, NY 12345</p>
+                        </div>
+                        <!-- End Single Widget -->
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <!-- Single Widget -->
+                        <div class="single-footer our-app">
+                            <h3>Our Mobile App</h3>
+                            <ul class="app-btn">
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-brands fa-apple"></i><span class="small-title">Download on
+                                            the</span>
+                                        <span class="big-title">App Store</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fa-brands fa-google-play"></i><span class="small-title">Download
+                                            on the</span>
+                                        <span class="big-title">Google Play</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- End Single Widget -->
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <!-- Single Widget -->
+                        <div class="single-footer f-link">
+                            <h3>Information</h3>
+                            <ul>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="#">Contact Us</a></li>
+                                <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                                <li><a href="#">Sitemap</a></li>
+                                <li><a href="#">FAQs Page</a></li>
+                            </ul>
+                        </div>
+                        <!-- End Single Widget -->
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <!-- Single Widget -->
+                        <div class="single-footer f-link">
+                            <h3>Shop Departments</h3>
+                            <ul>
+                                <li><a href="#">Computers & Accessories</a></li>
+                                <li><a href="#">Smartphones & Tablets</a></li>
+                                <li><a href="#">TV, Video & Audio</a></li>
+                                <li><a href="#">Cameras, Photo & Video</a></li>
+                                <li><a href="#">Headphones</a></li>
+                            </ul>
+                        </div>
+                        <!-- End Single Widget -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer Middle -->
+    <!-- Start Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="inner-content">
+                <div class="row align-items-center">
+                    <div class="col-lg-4 col-12">
+                        <div class="payment-gateway">
+                            <span>We Accept:</span>
+                            <img src="image/credit-cards-footer.png" alt="#">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <div class="copyright">
+                            <p>Designed and Developed by<a href="https://graygrids.com/" rel="nofollow"
+                                    target="_blank">Eng.Sahariar</a></p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-12">
+                        <ul class="socila">
+                            <li>
+                                <span>Follow Us On:</span>
+                            </li>
+                            <li><a href="javascript:void(0)"><i class="fa-brands fa-facebook"></i></a></li>
+                            <li><a href="javascript:void(0)"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="javascript:void(0)"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="javascript:void(0)"><i class="fa-brands fa-google"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Footer Bottom -->
+</footer>
+<!--/ End Footer Area -->
+
+<!-- ========================= scroll-top ========================= -->
+<button id="backToTop" title="Back to Top">↑</button>
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+         window.addEventListener('load', function() {
+        const loader = document.querySelector('.plorixa-loader');
+        setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.transition = 'opacity 0.5s ease';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 500);
+        }, 1000); // Shows loader for at least 1 second
+    });
+
+// Show/hide button based on scroll position
+window.onscroll = function() {
+        const button = document.getElementById("backToTop");
+        if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+            button.style.display = "block";
+        } else {
+            button.style.display = "none";
+        }
+    };
+
+    // Scroll to top when button is clicked
+    document.getElementById("backToTop").onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+
+
+    </script>
+</body>
+</html>

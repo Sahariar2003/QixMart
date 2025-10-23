@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QixMart.</title>
+    <link rel="icon" href="image/P.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!--[if lte IE 9]>
+      <p class="browserupgrade">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+        your experience and security.
+      </p>
+    <![endif]-->
+
+    <!-- Preloader -->
+    <div class="plorixa-loader">
+        <div class="loader-ring">
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+            <div class="loader-circle"></div>
+        </div>
+        <div class="loader-text">QIXMART</div>
+    </div>
+    <!-- /End Preloader -->
+
+
+    <!-- Header Section -->
+    <section class="header-section">
+        <!-- Top Header -->
+        <div class="top-header bg-white py-3">
+            <div class="container">
+                <div class="row align-items-center">
+                    <!-- Social Icons & Call -->
+                    <div class="col-md-4">
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Free Shipping Text -->
+                    <div class="col-12 col-md-4 text-center">
+                        <span class="top-header-text">
+                            Quality, Innovation, and Excellence
+                        </span>
+                    </div>
+
+                    <!-- Currency & Language Dropdowns -->
+                    <div class="col-md-4 text-end">
+                        <div class="dropdown d-inline-block me-3">
+                            <button class="btn btn-link text-dark text-decoration-none dropdown-toggle py-0 small"
+                                type="button" data-bs-toggle="dropdown">
+                                USD
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="#">USD</a></li>
+                                <li><a class="dropdown-item" href="#">EUR</a></li>
+                                <li><a class="dropdown-item" href="#">GBP</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="dropdown d-inline-block me-3">
+                            <button class="btn btn-link text-dark text-decoration-none dropdown-toggle py-0 small"
+                                type="button" data-bs-toggle="dropdown">
+                                English
+                            </button>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><a class="dropdown-item" href="#">English</a></li>
+                                <li><a class="dropdown-item" href="#">Spanish</a></li>
+                                <li><a class="dropdown-item" href="#">French</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header py-3">
+            <div class="container">
+                <div class="row">
+                    <!-- Brand Name -->
+                    <div class="col-12 col-md-3">
+                        <a href="/" class="text-decoration-none">
+                            <h1 class="brand-name m-0"><span>Q</span>ix<span>M</span>art<span>.</span></h1>
+                        </a>
+                    </div>
+
+                    <!-- Search Box -->
+                    <div class="col-6 col-md-6">
+                        <div class="search-box">
+                            <form class="d-flex position-relative">
+                                <select class="form-select category-select" style="width: 130px; border-radius: 5px 0 0 5px;">
+                                    <option value="">All Categories</option>
+                                    <option value="electronics">Electronics</option>
+                                    <option value="clothing">Clothing</option>
+                                    <option value="home">Home & Kitchen</option>
+                                    <option value="sports">Sports</option>
+                                    <option value="hardware">Hardware</option>
+                                    <option value="technology">Technology</option>
+                                </select>
+                                <input type="search" class="form-control search-input" placeholder="Enter your product name here" style="border-radius: 0;">
+                                <button type="submit" class="btn search-btn" style="border-radius: 0 5px 5px 0;">
+                                    <i class="fas fa-search"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Icons -->
+                    <div class="col-6 col-md-3 icons-wrapper mt-3">
+                        <div class="header-icons d-flex justify-content-end">
+                            <div class="auth-dropdown-wrapper">
+                                <a href="#" class="icon-link" id="profileIcon">
+                                    <i class="far fa-user"></i>
+                                </a>
+                                <div class="auth-dropdown" id="authDropdown">
+                                   
+                                   <!-- Sign In Form -->
+                                   <div class="auth-form signin-form" id="signinForm" >
+                                    <h5>Welcome Back</h5>
+                                    <form>
+                                        <div class="mb-2">
+                                            <input type="email" class="form-control" placeholder="Email" required>
+                                        </div>
+                                        <div class="mb-2">
+                                            <input type="password" class="form-control" placeholder="Password" required>
+                                        </div>
+                                        <button type="submit" class="w-100">Sign In</button>
+                                    </form>
+                                    <p class="text-center mt-2">
+                                        Don't have an account? 
+                                        <a href="#" id="showSignup">Sign Up</a>
+                                    </p>
+                                </div>
+                                   
+                                    <!-- Sign Up Form -->
+                                    <div class="auth-form signup-form" id="signupForm" style="display: none;">
+                                        <h5>Create Account</h5>
+                                        <form>
+                                            <div class="mb-2">
+                                                <input type="text" class="form-control" placeholder="Full Name" required>
+                                            </div>
+                                            <div class="mb-2">
+                                                <input type="email" class="form-control" placeholder="Email" required>
+                                            </div>
+                                            <div class="mb-2">
+                                                <input type="password" class="form-control" placeholder="New Password" required>
+                                            </div>
+                                            <div class="mb-2">
+                                                <input type="password" class="form-control" placeholder="Confirm Password" required>
+                                            </div>
+                                            <button type="submit" class="w-100">Sign Up</button>
+                                        </form>
+                                        <p class="text-center mt-2">
+                                            Already have an account? 
+                                            <a href="#" id="showSignin">Sign In</a>
+                                        </p>
+                                    </div>
+                                    
+                                    
+                                </div>
+                            </div>
+                            <a href="#" class="icon-link">
+                                <i class="far fa-heart"></i>
+                                <span class="badge">0</span>
+                            </a>
+                            <a href="#" class="icon-link">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="badge">0</span>
+                            </a>
+                            <div class="cart-dropdown">
+                                <div class="cart-items">
+                                    <div class="cart-item">
+                                        <img src="image/product-01.png" alt="Product">
+                                        <div class="item-details">
+                                            <h6>Myinnov M6s TWS</h6>
+                                            <p class="price">$99.99</p>
+                                            <div class="quantity">
+                                                <button class="qty-btn minus">-</button>
+                                                <input type="number" value="1" min="1">
+                                                <button class="qty-btn plus">+</button>
+                                            </div>
+                                        </div>
+                                        <button class="remove-item"><i class="fas fa-times"></i></button>
+                                    </div>
+                                    <div class="cart-item">
+                                        <img src="image/product-02.jpg" alt="Product">
+                                        <div class="item-details">
+                                            <h6>Fantech HQ54</h6>
+                                            <p class="price">$99.99</p>
+                                            <div class="quantity">
+                                                <button class="qty-btn minus">-</button>
+                                                <input type="number" value="1" min="1">
+                                                <button class="qty-btn plus">+</button>
+                                            </div>
+                                        </div>
+                                        <button class="remove-item"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </div>
+                                <div class="cart-summary">
+                                    <div class="subtotal">
+                                        <span>Subtotal:</span>
+                                        <span>$199.98</span>
+                                    </div>
+                                    <div class="cart-buttons">
+                                        <a href="#" class="btn btn-outline-primary">View Cart</a>
+                                        <a href="#" class="btn btn-primary">Checkout</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- End Header Section -->
+   
+    <!-- second header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-itom dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold fs-6 me-2" href="#" id="topCategoriesDropdown"
+                            role="button" data-bs-toggle="dropdown">
+                            <i class="fa-solid fa-bars"></i> All Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="topCategoriesDropdown">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Clothing</a></li>
+                            <li><a class="dropdown-item" href="#">Home & Kitchen</a></li>
+                            <li><a class="dropdown-item" href="#">Sports</a></li>
+                            <li><a class="dropdown-item" href="#">Hardware</a></li>
+                            <li><a class="dropdown-item" href="#">Technology</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold fs-6 me-2" href="about.html">About Us</a></li>
+                   
+                </ul>
+            </div>
+
+            <div class="text-center p-4">
+                <p id="currentDate" class="fs-5 text-muted"></p>
+            </div>
+        </div>
+
+
+    </nav>
+
+
+    <!-- Start Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-6 col-12">
+                    <div class="breadcrumbs-content">
+                        <h1 class="page-title">Single Product</h1>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-12">
+                    <ul class="breadcrumb-nav">
+                        <li>
+                            <a href="index.html">
+                                <i class="fas fa-home"></i> Home
+                            </a>
+                            <i class="fa-solid fa-angle-right"></i>
+                        </li>
+                        <li>
+                            <a href="shop.html">Shop</a>
+                            <i class="fa-solid fa-angle-right"></i>
+                        </li>
+                        <li>Single Product</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Breadcrumbs -->
+    <!-- Start Item Details -->
+    <section class="item-details section py-3">
+        <div class="container">
+            <div class="top-area">
+                <div class="row align-items-center">
+                    <!-- Product Images Column -->
+                    <div class="col-lg-6 col-md-12 col-12">
+                        <div class="product-images">
+                            <main id="gallery">
+                                <div class="main-img">
+                                    <img src="image/product-07.jpg" id="current" alt="Main Product Image" class="zoom-image">
+                                </div>
+                                <div class="images">
+                                    <img src="image/product-01.png" class="img" alt="Product Thumbnail 1">
+                                    <img src="image/product-02.jpg" class="img" alt="Product Thumbnail 2">
+                                    <img src="image/product-03.jpg" class="img" alt="Product Thumbnail 3">
+                                    <img src="image/product-04.jpg" class="img" alt="Product Thumbnail 4">
+                                    <img src="image/product-05.jpg" class="img" alt="Product Thumbnail 5">
+                                </div>
+                            </main>
+                        </div>
+                    </div>
+
+                    <!-- Product Info Column -->
+                    <div class="col-lg-6 col-md-12 col-12 m-0-i">
+                        <div class="product-info"  >
+                            <!-- Product Title & Category -->
+                            <h2 class="title">Google Mobile Phone Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat animi cumque natus veniam molestias assumenda!</h2>
+                            <p class="category">
+                                <i class="fas fa-tag"></i> 
+                                Category: <a href="#">Mobiles</a>
+                            </p>
+
+                            <!-- Price -->
+                            <div class="price-wrapper">
+                                <h3 class="price">
+                                    $850 <span class="original-price">$945</span>
+                                </h3>
+                            </div>
+
+                            <!-- Product Description -->
+                            <div class="product-description">
+                                <p class="info-text">
+                                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste sint numquam ipsa quod, maiores quia.
+                                </p>
+                            </div>
+
+                            <!-- Product Options -->
+                            <div class="product-options">
+                                <div class="row">
+                                    <!-- Rating Summary -->
+                                    <div class="col-12 mb-4">
+                                        <div class="rating-summary">
+                                            <div class="rating-header">
+                                                <span class="average-rating">4.5</span>
+                                                <div class="stars">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star-half-alt"></i>
+                                                </div>
+                                                <span class="total-ratings">(245 ratings)</span>
+                                            </div>
+                                            
+                                            <!-- Hover Modal -->
+                                            <div class="rating-details">
+                                                <div class="rating-bar">
+                                                    <span class="rating-level">5 stars</span>
+                                                    <div class="progress">
+                                                        <div class="progress-bar" role="progressbar" style="width: 65%"></div>
+                                                    </div>
+                                                    <span class="rating-count">160</span>
+                                                </div>
+                                                <div class="rating-bar">
+                                                    <span class="rating-level">4 stars</span>
+                                                    <div class="progress">
+                                                        <div class="progress-bar" role="progressbar" style="width: 20%"></div>
+                                                    </div>
+                                                    <span class="rating-count">50</span>
+                                                </div>
+                                                <div class="rating-bar">
+                                                    <span class="rating-level">3 stars</span>
+                                                    <div class="progress">
+                                                        <div class="progress-bar" role="progressbar" style="width: 10%"></div>
+                                                    </div>
+                                                    <span class="rating-count">25</span>
+                                                </div>
+                                                <div class="rating-bar">
+                                                    <span class="rating-level">2 stars</span>
+                                                    <div class="progress">
+                                                        <div class="progress-bar" role="progressbar" style="width: 3%"></div>
+                                                    </div>
+                                                    <span class="rating-count">7</span>
+                                                </div>
+                                                <div class="rating-bar">
+                                                    <span class="rating-level">1 star</span>
+                                                    <div class="progress">
+                                                        <div class="progress-bar" role="progressbar" style="width: 2%"></div>
+                                                    </div>
+                                                    <span class="rating-count">3</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Color Selection -->
+                                    <!-- <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="form-group color-option">
+                                            <label class="title-label">Select Color</label>
+                                            <div class="color-options">
+                                                <div class="color-option-item">
+                                                    <input type="radio" name="color" id="color-black" checked>
+                                                    <label for="color-black" style="background-color: #000;">Black</label>
+                                                </div>
+                                                <div class="color-option-item">
+                                                    <input type="radio" name="color" id="color-blue">
+                                                    <label for="color-blue" style="background-color: #0066cc;">Blue</label>
+                                                </div>
+                                                <div class="color-option-item">
+                                                    <input type="radio" name="color" id="color-red">
+                                                    <label for="color-red" style="background-color: #cc0000;">Red</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div> -->
+
+                                    <!-- Quantity Selection -->
+                                    <!-- <div class="col-lg-6 col-md-6 col-12 mb-5">
+                                        <div class="form-group quantity">
+                                            <label>Quantity</label>
+                                            <div class="quantity-input">
+                                                <button class="qty-btn" id="decrease">-</button>
+                                                <input type="number" value="1" min="1" max="10">
+                                                <button class="qty-btn" id="increase">+</button>
+                                            </div>
+                                        </div>
+                                    </div> -->
+                                    
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="product-actions">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <button class="btn btn-primary w-100">
+                                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <button class="btn btn-outline-primary w-100">
+                                            <i class="far fa-heart"></i> Add to Wishlist
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Customer Reviews Section -->
+                            <div class="customer-reviews mt-4">
+                                <h4 class="reviews-title">Recent Reviews</h4>
+                                
+                                <!-- Review Item -->
+                                <div class="review-item">
+                                    <div class="reviewer-info d-flex align-items-center">
+                                        <img src="https://i.pinimg.com/736x/41/e0/39/41e0398984b0f1a0c79acfb0694bfcce.jpg" alt="Reviewer" class="rounded-circle" width="40">
+                                        <div class="ms-2">
+                                            <h6 class="mb-0">John Doe</h6>
+                                            <div class="stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <small class="ms-auto text-muted">2 days ago</small>
+                                    </div>
+                                    <p class="review-text mt-2">Great product! The quality is excellent and it arrived earlier than expected. Would definitely recommend.</p>
+                                </div>
+
+                                <!-- Review Item -->
+                                <div class="review-item">
+                                    <div class="reviewer-info d-flex align-items-center">
+                                        <img src="https://static.vecteezy.com/system/resources/previews/024/183/525/non_2x/avatar-of-a-man-portrait-of-a-young-guy-illustration-of-male-character-in-modern-color-style-vector.jpg" alt="Reviewer" class="rounded-circle" width="40">
+                                        <div class="ms-2">
+                                            <h6 class="mb-0">Sarah Smith</h6>
+                                            <div class="stars">
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="fas fa-star"></i>
+                                                <i class="far fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <small class="ms-auto text-muted">1 week ago</small>
+                                    </div>
+                                    <p class="review-text mt-2">Good value for money. The only minor issue was with the packaging, but the product itself is perfect.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="product-details-info py-5">
+                <div class="single-block">
+                    <div class="row">
+                        <div class="col-lg-6 col-12">
+                            <div class="info-body custom-responsive-margin">
+                                <h4>Details</h4>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                                    irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
+                                <h4>Features</h4>
+                                <ul class="features">
+                                    <li>Capture 4K30 Video and 12MP Photos</li>
+                                    <li>Game-Style Controller with Touchscreen</li>
+                                    <li>View Live Camera Feed</li>
+                                    <li>Full Control of HERO6 Black</li>
+                                    <li>Use App for Dedicated Camera Operation</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-12">
+                            <div class="info-body">
+                                <h4>Specifications</h4>
+                                <ul class="normal-list">
+                                    <li><span>Weight:</span> 35.5oz (1006g)</li>
+                                    <li><span>Maximum Speed:</span> 35 mph (15 m/s)</li>
+                                    <li><span>Maximum Distance:</span> Up to 9,840ft (3,000m)</li>
+                                    <li><span>Operating Frequency:</span> 2.4GHz</li>
+                                    <li><span>Manufacturer:</span> GoPro, USA</li>
+                                </ul>
+                                <h4>Shipping Options:</h4>
+                                <ul class="normal-list">
+                                    <li><span>Courier:</span> 2 - 4 days, $22.50</li>
+                                    <li><span>Local Shipping:</span> up to one week, $10.00</li>
+                                    <li><span>UPS Ground Shipping:</span> 4 - 6 days, $18.00</li>
+                                    <li><span>Unishop Global Export:</span> 3 - 4 days, $25.00</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Item Details -->
+
+    <!-- Review Modal -->
+    <div class="modal fade review-modal" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Leave a Review</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label for="review-name">Your Name</label>
+                                <input class="form-control" type="text" id="review-name" required>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label for="review-email">Your Email</label>
+                                <input class="form-control" type="email" id="review-email" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label for="review-subject">Subject</label>
+                                <input class="form-control" type="text" id="review-subject" required>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label for="review-rating">Rating</label>
+                                <select class="form-control" id="review-rating">
+                                    <option>5 Stars</option>
+                                    <option>4 Stars</option>
+                                    <option>3 Stars</option>
+                                    <option>2 Stars</option>
+                                    <option>1 Star</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="review-message">Review</label>
+                        <textarea class="form-control" id="review-message" rows="8" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer button">
+                    <button type="button" class="btn">Submit Review</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Review Modal -->
+
+    <!-- Start Related Products -->
+    <section class="related-products section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Related Products</h2>
+                <p>Products you might also like</p>
+            </div>
+            
+            <!-- Swiper -->
+            <div class="swiper related-products-slider">
+                <div class="swiper-wrapper">
+                    <!-- Product Card 1 -->
+                    <div class="swiper-slide">
+                        <a href="product-details.html" class="text-decoration-none">
+                            <div class="card product-card h-100">
+                                <div class="discount-badge">Save: $50 (-10%)</div>
+                                <img src="image/product-06.jpg" class="card-img-top p-3" alt="Gaming Headset" style="height: 300px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Razer Kraken X Gaming Headset</h5>
+                                    <div class="price-block">
+                                        <span class="current-price">$49.99</span>
+                                        <span class="original-price">$99.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="swiper-slide">
+                        <a href="product-details.html" class="text-decoration-none">
+                            <div class="card product-card h-100">
+                                <div class="discount-badge">Save: $100 (-20%)</div>
+                                <img src="image/product-05.jpg" class="card-img-top p-3" alt="Mechanical Keyboard" style="height: 300px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Corsair K95 RGB Platinum</h5>
+                                    <div class="price-block">
+                                        <span class="current-price">$159.99</span>
+                                        <span class="original-price">$199.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="swiper-slide">
+                        <a href="product-details.html" class="text-decoration-none">
+                            <div class="card product-card h-100">
+                                <div class="discount-badge">Save: $30 (-15%)</div>
+                                <img src="image/product-04.jpg" class="card-img-top p-3" alt="Gaming Mouse" style="height: 300px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Logitech G502 HERO</h5>
+                                    <div class="price-block">
+                                        <span class="current-price">$39.99</span>
+                                        <span class="original-price">$69.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="swiper-slide">
+                        <a href="product-details.html" class="text-decoration-none">
+                            <div class="card product-card h-100">
+                                <div class="discount-badge">Save: $200 (-20%)</div>
+                                <img src="image/product-03.jpg" class="card-img-top p-3" alt="Gaming Monitor" style="height: 300px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">ASUS ROG Swift PG279QM</h5>
+                                    <div class="price-block">
+                                        <span class="current-price">$799.99</span>
+                                        <span class="original-price">$999.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="swiper-slide">
+                        <a href="product-details.html" class="text-decoration-none">
+                            <div class="card product-card h-100">
+                                <div class="discount-badge">Save: $150 (-25%)</div>
+                                <img src="image/product-02.jpg" class="card-img-top p-3" alt="Gaming Chair" style="height: 300px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">SecretLab Titan EVO 2022</h5>
+                                    <div class="price-block">
+                                        <span class="current-price">$449.99</span>
+                                        <span class="original-price">$599.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="swiper-slide">
+                        <a href="product-details.html" class="text-decoration-none">
+                            <div class="card product-card h-100">
+                                <div class="discount-badge">Save: $40 (-20%)</div>
+                                <img src="image/product-01.png" class="card-img-top p-3" alt="Wireless Earbuds" style="height: 300px; object-fit: contain;">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Galaxy Buds Pro</h5>
+                                    <div class="price-block">
+                                        <span class="current-price">$159.99</span>
+                                        <span class="original-price">$199.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Add Navigation -->
+                <!-- <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div> -->
+                
+                <!-- Add Pagination -->
+                <!-- <div class="swiper-pagination"></div> -->
+            </div>
+        </div>
+    </section>
+    <!-- End Related Products -->
+
+    <!-- Start Footer Area -->
+    <footer class="footer">
+        <!-- Start Footer Top -->
+        <div class="footer-top">
+            <div class="container">
+                <div class="inner-content">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-4 col-12">
+                            <div class="footer-logo">
+                                <h1 class="brand-name m-0"><span>Q</span><span style="color: white;">ix</span><span>M</span><span style="color: white;">art</span><span>.</span></h1>
+                            </div>
+                        </div>
+                        <div class="col-lg-9 col-md-8 col-12">
+                            <div class="footer-newsletter">
+                                <h4 class="title">
+                                    Subscribe to our Newsletter
+                                    <span>Get all the latest information, Sales and Offers.</span>
+                                </h4>
+                                <div class="newsletter-form-head">
+                                    <form action="#" method="get" target="_blank" class="newsletter-form">
+                                        <input name="EMAIL" placeholder="Email address here..." type="email">
+                                        <div class="button">
+                                            <button class="btn">Subscribe<span class="dir-part"></span></button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Top -->
+        <!-- Start Footer Middle -->
+        <div class="footer-middle">
+            <div class="container">
+                <div class="bottom-inner">
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <!-- Single Widget -->
+                            <div class="single-footer f-contact">
+                                <h3>Get In Touch With Us</h3>
+                                <p class="phone">Phone: +1 (900) 33 169 7720</p>
+                                <p class="mail">
+                                    <a href="#">support@plorixa.com</a>
+                                </p>
+                                <p class="address">Address: 123 Anywhere, Any City, NY 12345</p>
+                            </div>
+                            <!-- End Single Widget -->
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <!-- Single Widget -->
+                            <div class="single-footer our-app">
+                                <h3>Our Mobile App</h3>
+                                <ul class="app-btn">
+                                    <li>
+                                        <a href="#">
+                                            <i class="fa-brands fa-apple"></i><span class="small-title">Download on
+                                                the</span>
+                                            <span class="big-title">App Store</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#">
+                                            <i class="fa-brands fa-google-play"></i><span class="small-title">Download
+                                                on the</span>
+                                            <span class="big-title">Google Play</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- End Single Widget -->
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <!-- Single Widget -->
+                            <div class="single-footer f-link">
+                                <h3>Information</h3>
+                                <ul>
+                                    <li><a href="about.html">About Us</a></li>
+                                    <li><a href="#">Contact Us</a></li>
+                                    <li><a href="terms-condition.html">Terms and Conditions</a></li>
+                                    <li><a href="#">Sitemap</a></li>
+                                    <li><a href="#">FAQs Page</a></li>
+                                </ul>
+                            </div>
+                            <!-- End Single Widget -->
+                        </div>
+                        <div class="col-lg-3 col-md-6 col-12">
+                            <!-- Single Widget -->
+                            <div class="single-footer f-link">
+                                <h3>Shop Departments</h3>
+                                <ul>
+                                    <li><a href="#">Computers & Accessories</a></li>
+                                    <li><a href="#">Smartphones & Tablets</a></li>
+                                    <li><a href="#">TV, Video & Audio</a></li>
+                                    <li><a href="#">Cameras, Photo & Video</a></li>
+                                    <li><a href="#">Headphones</a></li>
+                                </ul>
+                            </div>
+                            <!-- End Single Widget -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Middle -->
+        <!-- Start Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="inner-content">
+                    <div class="row align-items-center">
+                        <div class="col-lg-4 col-12">
+                            <div class="payment-gateway">
+                                <span>We Accept:</span>
+                                <img src="image/credit-cards-footer.png" alt="#">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-12">
+                            <div class="copyright">
+                                <p>Designed and Developed by<a href="https://graygrids.com/" rel="nofollow"
+                                        target="_blank">Eng.Sahariar</a></p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-12">
+                            <ul class="socila">
+                                <li>
+                                    <span>Follow Us On:</span>
+                                </li>
+                                <li><a href="javascript:void(0)"><i class="fa-brands fa-facebook"></i></a></li>
+                                <li><a href="javascript:void(0)"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="javascript:void(0)"><i class="fa-brands fa-instagram"></i></a></li>
+                                <li><a href="javascript:void(0)"><i class="fa-brands fa-google"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Footer Bottom -->
+    </footer>
+    <!--/ End Footer Area -->
+
+    <!-- ========================= scroll-top ========================= -->
+    <button id="backToTop" title="Back to Top">↑</button>
+    <script src="js/script.js"></script>
+    <script type="text/javascript">
+        const current = document.getElementById("current");
+        const opacity = 0.6;
+        const imgs = document.querySelectorAll(".img");
+        imgs.forEach(img => {
+            img.addEventListener("click", (e) => {
+                //reset opacity
+                imgs.forEach(img => {
+                    img.style.opacity = 1;
+                });
+                current.src = e.target.src;
+                //adding class 
+                //current.classList.add("fade-in");
+                //opacity
+                e.target.style.opacity = opacity;
+            });
+        });
+
+        window.addEventListener('load', function() {
+        const loader = document.querySelector('.plorixa-loader');
+        setTimeout(() => {
+            loader.style.opacity = '0';
+            loader.style.transition = 'opacity 0.5s ease';
+            setTimeout(() => {
+                loader.style.display = 'none';
+            }, 500);
+        }, 1000); // Shows loader for at least 1 second
+    });
+
+        // Cart Dropdown Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+        const cartIcon = document.querySelector('.icon-link .fa-shopping-cart').parentElement;
+        const cartDropdown = document.querySelector('.cart-dropdown');
+        
+        // Toggle cart dropdown
+        cartIcon.addEventListener('click', function(e) {
+            e.preventDefault();
+            cartDropdown.classList.toggle('show');
+        });
+
+        // Close cart dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!cartIcon.contains(e.target) && !cartDropdown.contains(e.target)) {
+                cartDropdown.classList.remove('show');
+            }
+        });
+
+        // Quantity buttons functionality
+        const quantityInputs = document.querySelectorAll('.quantity input');
+        quantityInputs.forEach(input => {
+            const minusBtn = input.previousElementSibling;
+            const plusBtn = input.nextElementSibling;
+
+            minusBtn.addEventListener('click', () => {
+                if (input.value > 1) {
+                    input.value = parseInt(input.value) - 1;
+                }
+            });
+
+            plusBtn.addEventListener('click', () => {
+                input.value = parseInt(input.value) + 1;
+            });
+        });
+
+        // Remove item functionality
+        const removeButtons = document.querySelectorAll('.remove-item');
+        removeButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                button.closest('.cart-item').remove();
+            });
+        });
+    });
+    document.addEventListener('DOMContentLoaded', function() {
+        const profileIcon = document.getElementById('profileIcon');
+        const authDropdown = document.getElementById('authDropdown');
+        const signupForm = document.getElementById('signupForm');
+        const signinForm = document.getElementById('signinForm');
+        const showSigninLink = document.getElementById('showSignin');
+        const showSignupLink = document.getElementById('showSignup');
+
+        // Toggle dropdown when clicking profile icon
+        profileIcon.addEventListener('click', function(e) {
+            e.preventDefault();
+            authDropdown.classList.toggle('show');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!authDropdown.contains(e.target) && !profileIcon.contains(e.target)) {
+                authDropdown.classList.remove('show');
+            }
+        });
+
+        // Switch between signup and signin forms
+        showSigninLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            signupForm.style.display = 'none';
+            signinForm.style.display = 'block';
+        });
+
+        showSignupLink.addEventListener('click', function(e) {
+            e.preventDefault();
+            signinForm.style.display = 'none';
+            signupForm.style.display = 'block';
+        });
+    });
+// Show/hide button based on scroll position
+window.onscroll = function() {
+        const button = document.getElementById("backToTop");
+        if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+            button.style.display = "block";
+        } else {
+            button.style.display = "none";
+        }
+    };
+
+    // Scroll to top when button is clicked
+    document.getElementById("backToTop").onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const ratingSummary = document.querySelector('.rating-summary');
+        
+        // Optional: Add animation when showing rating details
+        ratingSummary.addEventListener('mouseenter', function() {
+            const bars = this.querySelectorAll('.progress-bar');
+            bars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0';
+                setTimeout(() => {
+                    bar.style.width = width;
+                }, 50);
+            });
+        });
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const image = document.querySelector('.zoom-image');
+        
+        image.addEventListener('mousemove', function(e) {
+            const rect = e.target.getBoundingClientRect();
+            const x = ((e.clientX - rect.left) / rect.width) * 100;
+            const y = ((e.clientY - rect.top) / rect.height) * 100;
+            
+            this.style.setProperty('--x', x + '%');
+            this.style.setProperty('--y', y + '%');
+        });
+    });
+// Initialize Swiper
+var swiper = new Swiper(".related-products-slider", {
+    slidesPerView: 1,
+    spaceBetween: 30,
+    loop: true,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+    },
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+        640: {
+            slidesPerView: 2,
+        },
+        768: {
+            slidesPerView: 3,
+        },
+        1024: {
+            slidesPerView: 4,
+        },
+    },
+});
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- First: jQuery (if needed) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Second: Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Third: Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- Fourth: Your custom script -->
+    <script src="js/script.js"></script>
+    
+    <!-- Fifth: Initialize Swiper (add this inline script) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize Swiper
+            const swiper = new Swiper('.related-products-slider', {
+                // Enable debugger to see if Swiper is initialized
+                debug: true,
+                // Essential parameters
+                slidesPerView: 2,
+                spaceBetween: 10,
+                loop: true,
+                
+                // Navigation arrows
+                navigation: {
+                    nextEl: '.swiper-button-next',
+                    prevEl: '.swiper-button-prev',
+                },
+                
+                // Pagination
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+                
+                // Responsive breakpoints
+                breakpoints: {
+                    640: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                    },
+                    768: {
+                        slidesPerView: 3,
+                        spaceBetween: 30,
+                    },
+                    1024: {
+                        slidesPerView: 4,
+                        spaceBetween: 30,
+                    },
+                },
+                
+                // Auto play
+                autoplay: {
+                    delay: 2500,
+                    disableOnInteraction: false,
+                },
+            });
+            
+            // Log to confirm initialization
+            console.log('Swiper initialized:', swiper);
+        });
+    </script>
+</body>
+
+</html>
